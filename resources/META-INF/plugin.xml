@@ -10,16 +10,18 @@
     <category>UI</category>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor url="https://www.yourcompany.com">YourCompany</vendor>
-
+    <vendor >just some developer</vendor>
+<!--    url="https://www.yourcompany.com"-->
     <idea-version since-build="253"/>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        Enter short description for your theme here.<br>
-        <em>most HTML tags may be used</em>
-        ]]></description>
+        <img src="/screenShot.png" alt="ZZZ Nano theme preview"><br><br>
+        <p><strong>ZZZ Nano</strong> is a dark theme for IntelliJ IDEA<br> featuring deep, near-black backgrounds and acid-green accents. It supports Island UI.</p>
+        <p>The concept for this theme is not mine; it was originally created by lizyoko9.</p>
+        <a href="https://github.com/lizyoko9/zzz-nano-theme.git">ZZZ Nano theme original</a>
+    ]]></description>
 
     <!-- Short summary of new features and bugfixes in the latest plugin version.
          Displayed on the Plugin Page and IDE Plugin Manager. Simple HTML elements can be included between <![CDATA[  ]]> tags. -->

@@ -9,4 +9,6 @@
             <stop offset="0.93739" stop-color="#6B57FF"/>
         </linearGradient>
     </defs>
+    <rect x="0" y="0" width="40" height="40" fill="#08090A" />
+    <text x="20" y="27" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" letter-spacing="-1.5" fill="#D4F600">zzz</text>
 </svg>
