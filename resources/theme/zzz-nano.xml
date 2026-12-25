@@ -13,19 +13,38 @@
     <option name="VCS_ADDED_LINES_COLOR" value="79CCA9" />
     <option name="VCS_MODIFIED_LINES_COLOR" value="E1B56B" />
     <option name="VCS_DELETED_LINES_COLOR" value="89AFFF" />
+    <option name="ADDED_LINES_COLOR" value="79CCA9" />
+    <option name="MODIFIED_LINES_COLOR" value="E1B56B" />
+    <option name="DELETED_LINES_COLOR" value="89AFFF" />
     <option name="FILESTATUS_ADDED" value="79CCA9" />
     <option name="FILESTATUS_COPIED" value="79CCA9" />
     <option name="FILESTATUS_DELETED" value="89AFFF" />
     <option name="FILESTATUS_HIJACKED" value="E1B56B" />
     <option name="FILESTATUS_MODIFIED" value="E1B56B" />
     <option name="FILESTATUS_MERGED" value="79CCA9" />
-    <option name="FILESTATUS_MERGED_WITH_CONFLICTS" value="FFBF00" />
-    <option name="FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="FFBF00" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_DELETED_FROM_FILE_SYSTEM" value="89AFFF" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_IGNORED" value="626874" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_CONFLICTS" value="FFBF00" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_BOTH_CONFLICTS" value="FFBF00" />
+    <option name="FILESTATUS_IDEA_FILESTATUS_MERGED_WITH_PROPERTY_CONFLICTS" value="FFBF00" />
+    <option name="FILESTATUS_RENAMED" value="E1B56B" />
+    <option name="FILESTATUS_SWITCHED" value="E1B56B" />
+    <option name="FILESTATUS_OBSOLETE" value="626874" />
+    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="858B96" />
+    <option name="FILESTATUS_NOT_CHANGED_RECURSIVE" value="858B96" />
+    <option name="FILESTATUS_addedOutside" value="79CCA9" />
+    <option name="FILESTATUS_modifiedOutside" value="E1B56B" />
+    <option name="FILESTATUS_changelistConflict" value="FFBF00" />
     <option name="FILESTATUS_UNKNOWN" value="858B96" />
-    <option name="FILESTATUS_IGNORED" value="626874" />
     <option name="FILESTATUS_SUPPRESSED" value="626874" />
   </colors>
   <attributes>
+    <option name="TEXT">
+      <value>
+        <option name="FOREGROUND" value="D4D8DF" />
+        <option name="BACKGROUND" value="0C0D0F" />
+      </value>
+    </option>
     <option name="DEFAULT_TEXT">
       <value>
         <option name="FOREGROUND" value="D4D8DF" />
@@ -69,6 +88,11 @@
       </value>
     </option>
     <option name="DEFAULT_INTERFACE_NAME">
+      <value>
+        <option name="FOREGROUND" value="E9FF7C" />
+      </value>
+    </option>
+    <option name="ANNOTATION_NAME_ATTRIBUTES">
       <value>
         <option name="FOREGROUND" value="E9FF7C" />
       </value>
