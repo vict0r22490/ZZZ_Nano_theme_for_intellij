@@ -1,16 +1,16 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
-    <id>zzz-nano-theme-for-intellij</id>
+    <id>com.github.vict0r22490.nano-theme-for-intellij</id>
     <version>1.0.0</version>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
-    <name>ZZZ Nano for intellij</name>
+    <name>ZZZ Nano theme (unofficial)</name>
     <category>UI</category>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor >just some developer</vendor>
+    <vendor email="k407832@gmail.com" url="https://github.com/vict0r22490">vict0r</vendor>
 <!--    url="https://www.yourcompany.com"-->
     <idea-version since-build="253"/>
 
