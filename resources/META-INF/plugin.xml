@@ -6,7 +6,7 @@
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-name -->
-    <name>ZZZ Nano theme (unofficial)</name>
+    <name>ZZZ Nano Theme (Unofficial)</name>
     <category>UI</category>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
@@ -17,7 +17,6 @@
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        <img src="/screenShot.png" alt="ZZZ Nano theme preview"><br><br>
         <p><strong>ZZZ Nano</strong> is a dark theme for IntelliJ IDEA<br> featuring deep, near-black backgrounds and acid-green accents. It supports Island UI.</p>
         <p>The concept for this theme is not mine; it was originally created by lizyoko9.</p>
         <a href="https://github.com/lizyoko9/zzz-nano-theme.git">ZZZ Nano theme original</a>
