@@ -28,145 +28,213 @@
     "Button": {
       "borderColor": "background",
       "focusedBorderColor": "accent",
+      "background": "surface",
+      "foreground": "text",
+      "startBackground": "surface",
+      "endBackground": "surface",
+      "startBorderColor": "border",
+      "endBorderColor": "border",
+      "disabledBackground": "surface",
+      "disabledText": "textDisabled",
+      "disabledBorderColor": "border",
       "default": {
         "borderColor": "background",
         "focusColor": "accent",
-        "focusedBorderColor": "accent"
+        "focusedBorderColor": "accent",
+        "startBackground": "accent",
+        "endBackground": "accent",
+        "foreground": "windowBackground",
+        "startBorderColor": "accent",
+        "endBorderColor": "accent"
       }
     },
     "Component": {
-      "borderColor": "#2A2E37",
-      "disabledBorderColor": "#1F2229",
+      "borderColor": "border",
+      "disabledBorderColor": "border",
       "focusColor": "accent",
       "focusedBorderColor": "accent",
-      "hoverBorderColor": "accent"
+      "hoverBorderColor": "accent",
+      "disabledForeground": "textDisabled",
+      "errorFocusColor": "error",
+      "warningFocusColor": "warning"
     },
     "Islands": 1,
-    "Island.borderColor": "background",
-    "Borders.color": "border",
-    "Borders.ContrastBorderColor": "border",
-    "Component.borderColor": "border",
-    "MainWindow.background": "windowBackground",
-    "MainToolbar.background": "windowBackground",
-    "MainToolbar.borderColor": "border",
-    "StatusBar.background": "windowBackground",
-    "StatusBar.borderColor": "border",
-    "Panel.background": "background",
-    "Editor.background": "#0C0D0F",
-    "Editor.foreground": "text",
-    "EditorTabs.background": "background",
-    "EditorTabs.underlinedTabBackground": "surface",
-    "EditorTabs.inactiveUnderlinedTabBackground": "background",
-    "EditorTabs.underlinedBorderColor": "accent",
-    "EditorTabs.inactiveUnderlinedTabBorderColor": "border",
-    "EditorTabs.hoverBackground": "hover",
-    "ToolWindow.background": "#0C0D0F",
-    "ToolWindow.Header.background": "background",
-    "ToolWindow.Header.inactiveBackground": "background",
-    "ToolWindow.borderColor": "border",
-    "ToolWindow.Button.selectedBackground": "accent",
-    "ToolWindow.Button.selectedForeground": "background",
-    "ToolWindow.Stripe.background": "windowBackground",
-    "ToolWindow.Stripe.borderColor": "border",
-    "Tree.background": "background",
-    "Tree.foreground": "text",
-    "Tree.selectionBackground": "selection",
-    "Tree.selectionForeground": "text",
-    "Tree.selectionInactiveBackground": "selection",
-    "Tree.selectionInactiveForeground": "text",
-    "Tree.hoverBackground": "hover",
-    "List.background": "background",
-    "List.foreground": "text",
-    "List.selectionBackground": "#677801",
-    "List.selectionForeground": "windowBackground",
-    "List.selectionInactiveBackground": "selection",
-    "List.selectionInactiveForeground": "text",
-    "List.hoverBackground": "hover",
-    "Popup.background": "background",
-    "Popup.foreground": "#FFFFFF",
-    "Popup.borderColor": "border",
-    "Popup.Advertiser.background": "background",
-    "Popup.Advertiser.foreground": "#FFFFFF",
-    "PopupMenu.background": "background",
-    "PopupMenu.foreground": "#FFFFFF",
-    "Menu.background": "background",
-    "Menu.foreground": "#FFFFFF",
-    "Menu.selectionBackground": "accent",
-    "Menu.selectionForeground": "windowBackground",
-    "MenuItem.selectionBackground": "accent",
-    "MenuItem.selectionForeground": "windowBackground",
-    "CompletionPopup.foreground": "#FFFFFF",
-    "CompletionPopup.matchForeground": "accentSoft",
-    "CompletionPopup.selectionBackground": "#677801",
-    "CompletionPopup.selectionInactiveBackground": "selection",
-    "Table.background": "background",
-    "Table.foreground": "text",
-    "Table.selectionBackground": "accent",
-    "Table.selectionForeground": "windowBackground",
-    "Table.gridColor": "border",
-    "Table.hoverBackground": "hover",
-    "Button.background": "surface",
-    "Button.foreground": "text",
-    "Button.startBackground": "surface",
-    "Button.endBackground": "surface",
-    "Button.startBorderColor": "border",
-    "Button.endBorderColor": "border",
-    "Button.focusedBorderColor": "accent",
-    "Button.disabledBackground": "surface",
-    "Button.disabledText": "textDisabled",
-    "Button.disabledBorderColor": "border",
-    "Button.default.startBackground": "accent",
-    "Button.default.endBackground": "accent",
-    "Button.default.foreground": "windowBackground",
-    "Button.default.startBorderColor": "accent",
-    "Button.default.endBorderColor": "accent",
-    "TextField.background": "windowBackground",
-    "TextField.foreground": "text",
-    "TextField.inactiveForeground": "textDisabled",
-    "TextField.caretForeground": "accent",
-    "TextField.selectionBackground": "selection",
-    "TextArea.background": "windowBackground",
-    "TextArea.foreground": "text",
-    "TextArea.caretForeground": "accent",
-    "ComboBox.background": "windowBackground",
-    "ComboBox.foreground": "text",
-    "ComboBox.ArrowButton.background": "surface",
-    "CheckBox.background": "background",
-    "CheckBox.foreground": "text",
-    "CheckBox.disabledText": "textDisabled",
-    "RadioButton.background": "background",
-    "RadioButton.foreground": "text",
-    "RadioButton.disabledText": "textDisabled",
-    "ProgressBar.background": "surface",
-    "ProgressBar.foreground": "accent",
-    "ScrollBar.track": "background",
-    "ScrollBar.thumb": "hover",
-    "ScrollBar.thumbHover": "textSecondary",
-    "ToolTip.background": "background",
-    "ToolTip.foreground": "#FFFFFF",
-    "ToolTip.borderColor": "border",
-    "Link.activeForeground": "accentSoft",
-    "Link.hoverForeground": "accent",
-    "Label.disabledForeground": "textDisabled",
-    "Component.disabledForeground": "textDisabled",
-    "Component.disabledBorderColor": "border",
-    "Component.errorFocusColor": "error",
-    "Component.warningFocusColor": "warning",
-    "Notification.background": "surface",
-    "Notification.borderColor": "border",
-    "TabbedPane.background": "background",
-    "TabbedPane.contentAreaColor": "background",
-    "TabbedPane.hoverColor": "hover",
-    "TabbedPane.underlineColor": "accent",
-    "TabbedPane.focusColor": "accent",
-    "TabbedPane.selectedBackground": "surface",
-    "TabbedPane.selectedForeground": "text",
-    "DefaultTabs.background": "background",
-    "DefaultTabs.underlinedTabBackground": "surface",
-    "DefaultTabs.inactiveUnderlinedTabBackground": "background",
-    "DefaultTabs.underlineColor": "accent",
-    "DefaultTabs.inactiveUnderlineColor": "border",
-    "DefaultTabs.hoverBackground": "hover",
-    "DefaultTabs.borderColor": "border"
+    "Island": {
+      "borderColor": "background"
+    },
+    "Borders": {
+      "color": "border",
+      "ContrastBorderColor": "border"
+    },
+    "MainWindow": {
+      "background": "windowBackground"
+    },
+    "MainToolbar": {
+      "background": "windowBackground",
+      "borderColor": "border"
+    },
+    "StatusBar": {
+      "background": "windowBackground",
+      "borderColor": "border"
+    },
+    "Panel": {
+      "background": "background"
+    },
+    "Editor": {
+      "background": "#0C0D0F",
+      "foreground": "text"
+    },
+    "EditorTabs": {
+      "background": "background",
+      "underlinedTabBackground": "surface",
+      "inactiveUnderlinedTabBackground": "background",
+      "underlinedBorderColor": "accent",
+      "inactiveUnderlinedTabBorderColor": "border",
+      "hoverBackground": "hover"
+    },
+    "ToolWindow": {
+      "background": "#0C0D0F",
+      "Header": {
+        "background": "background",
+        "inactiveBackground": "background"
+      },
+      "borderColor": "border",
+      "Button": {
+        "selectedBackground": "accent",
+        "selectedForeground": "background",
+        "hoverBackground": "accent"
+      },
+      "Stripe": {
+        "background": "windowBackground",
+        "borderColor": "border"
+      }
+    },
+    "Tree": {
+      "background": "background",
+      "foreground": "text",
+      "selectionBackground": "selection",
+      "selectionForeground": "text",
+      "selectionInactiveBackground": "selection",
+      "selectionInactiveForeground": "text",
+      "hoverBackground": "hover"
+    },
+    "List": {
+      "background": "background",
+      "foreground": "text",
+      "selectionBackground": "#677801",
+      "selectionForeground": "windowBackground",
+      "selectionInactiveBackground": "selection",
+      "selectionInactiveForeground": "text",
+      "hoverBackground": "hover"
+    },
+    "Popup": {
+      "background": "background",
+      "foreground": "#FFFFFF",
+      "borderColor": "border",
+      "Advertiser": {
+        "background": "background",
+        "foreground": "#FFFFFF"
+      }
+    },
+    "PopupMenu": {
+      "background": "background",
+      "foreground": "#FFFFFF"
+    },
+    "Menu": {
+      "background": "background",
+      "foreground": "#FFFFFF",
+      "selectionBackground": "accent",
+      "selectionForeground": "windowBackground"
+    },
+    "MenuItem": {
+      "selectionBackground": "accent",
+      "selectionForeground": "windowBackground"
+    },
+    "CompletionPopup": {
+      "foreground": "#FFFFFF",
+      "matchForeground": "accentSoft",
+      "selectionBackground": "#677801",
+      "selectionInactiveBackground": "selection"
+    },
+    "Table": {
+      "background": "background",
+      "foreground": "text",
+      "selectionBackground": "accent",
+      "selectionForeground": "windowBackground",
+      "gridColor": "border",
+      "hoverBackground": "hover"
+    },
+    "TextField": {
+      "background": "windowBackground",
+      "foreground": "text",
+      "inactiveForeground": "textDisabled",
+      "caretForeground": "accent",
+      "selectionBackground": "selection"
+    },
+    "TextArea": {
+      "background": "windowBackground",
+      "foreground": "text",
+      "caretForeground": "accent"
+    },
+    "ComboBox": {
+      "background": "windowBackground",
+      "foreground": "text",
+      "ArrowButton": {
+        "background": "surface"
+      }
+    },
+    "CheckBox": {
+      "background": "background",
+      "foreground": "text",
+      "disabledText": "textDisabled"
+    },
+    "RadioButton": {
+      "background": "background",
+      "foreground": "text",
+      "disabledText": "textDisabled"
+    },
+    "ProgressBar": {
+      "background": "surface",
+      "foreground": "accent"
+    },
+    "ScrollBar": {
+      "track": "background",
+      "thumb": "hover",
+      "thumbHover": "textSecondary"
+    },
+    "ToolTip": {
+      "background": "background",
+      "foreground": "#FFFFFF",
+      "borderColor": "border"
+    },
+    "Link": {
+      "activeForeground": "accentSoft",
+      "hoverForeground": "accent"
+    },
+    "Label": {
+      "disabledForeground": "textDisabled"
+    },
+    "Notification": {
+      "background": "surface",
+      "borderColor": "border"
+    },
+    "TabbedPane": {
+      "background": "background",
+      "contentAreaColor": "background",
+      "hoverColor": "hover",
+      "underlineColor": "accent",
+      "focusColor": "accent",
+      "selectedBackground": "surface",
+      "selectedForeground": "text"
+    },
+    "DefaultTabs": {
+      "background": "background",
+      "underlinedTabBackground": "surface",
+      "inactiveUnderlinedTabBackground": "background",
+      "underlineColor": "accent",
+      "inactiveUnderlineColor": "border",
+      "hoverBackground": "hover",
+      "borderColor": "border"
+    }
   }
 }
