@@ -26,19 +26,15 @@
       "foreground": "text"
     },
     "Button": {
-      "borderColor": "background",
       "focusedBorderColor": "accent",
-      "background": "surface",
       "foreground": "text",
       "startBackground": "surface",
       "endBackground": "surface",
       "startBorderColor": "border",
       "endBorderColor": "border",
-      "disabledBackground": "surface",
       "disabledText": "textDisabled",
       "disabledBorderColor": "border",
       "default": {
-        "borderColor": "background",
         "focusColor": "accent",
         "focusedBorderColor": "accent",
         "startBackground": "accent",
@@ -70,8 +66,7 @@
       "background": "windowBackground"
     },
     "MainToolbar": {
-      "background": "windowBackground",
-      "borderColor": "border"
+      "background": "windowBackground"
     },
     "StatusBar": {
       "background": "windowBackground",
@@ -105,8 +100,7 @@
         "hoverBackground": "accent"
       },
       "Stripe": {
-        "background": "windowBackground",
-        "borderColor": "border"
+        "background": "windowBackground"
       }
     },
     "Tree": {
@@ -115,14 +109,13 @@
       "selectionBackground": "selection",
       "selectionForeground": "text",
       "selectionInactiveBackground": "selection",
-      "selectionInactiveForeground": "text",
       "hoverBackground": "hover"
     },
     "List": {
       "background": "background",
       "foreground": "text",
-      "selectionBackground": "#677801",
-      "selectionForeground": "windowBackground",
+      "selectionBackground": "surface",
+      "selectionForeground": "text",
       "selectionInactiveBackground": "selection",
       "selectionInactiveForeground": "text",
       "hoverBackground": "hover"
@@ -130,10 +123,19 @@
     "Popup": {
       "background": "background",
       "foreground": "#FFFFFF",
-      "borderColor": "border",
+      "borderColor": "accent",
+      "inactiveBorderColor": "accent",
       "Advertiser": {
         "background": "background",
         "foreground": "#FFFFFF"
+      },
+      "Header": {
+        "activeBackground": "background",
+        "inactiveBackground": "background"
+      },
+      "Toolbar": {
+        "background": "background",
+        "borderColor": "accent"
       }
     },
     "PopupMenu": {
@@ -153,8 +155,29 @@
     "CompletionPopup": {
       "foreground": "#FFFFFF",
       "matchForeground": "accentSoft",
-      "selectionBackground": "#677801",
-      "selectionInactiveBackground": "selection"
+      "selectionBackground": "surface",
+      "selectionInactiveBackground": "selection",
+      "Advertiser": {
+        "background": "background",
+        "foreground": "text",
+        "borderInsets": "accent"
+      }
+    },
+    "InformationHint": {
+      "background": "background",
+      "borderColor": "accent"
+    },
+    "ValidationTooltip": {
+      "errorBackground": "background",
+      "errorBorderColor": "#FE2857",
+      "warningBackground": "background",
+      "warningBorderColor": "#F27A00"
+    },
+    "ParameterInfo": {
+      "background": "background",
+      "foreground": "text",
+      "currentParameterForeground": "#ffffff",
+      "borderColor": "accent"
     },
     "Table": {
       "background": "background",
