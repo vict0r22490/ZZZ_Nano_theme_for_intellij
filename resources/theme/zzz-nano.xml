@@ -2,6 +2,7 @@
   <colors>
     <option name="DOCUMENTATION_COLOR" value="0C0D0F" />
     <option name="BACKGROUND_COLOR" value="0C0D0F" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="0C0D0F" />
     <option name="INFORMATION_HINT" value="D4F600" />
     <option name="ERROR_HINT" value="FE2857" />
     <option name="HINT_BORDER" value="D4F600" />
@@ -50,6 +51,53 @@
       <value>
         <option name="FOREGROUND" value="D4D8DF" />
         <option name="BACKGROUND" value="0C0D0F" />
+      </value>
+    </option>
+    <option name="ERRORS_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="FE2857" />
+        <option name="EFFECT_TYPE" value="2" />
+        <option name="ERROR_STRIPE_COLOR" value="FE2857" />
+      </value>
+    </option>
+    <option name="WRONG_REFERENCES_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="FE2857" />
+        <option name="EFFECT_TYPE" value="2" />
+        <option name="ERROR_STRIPE_COLOR" value="FE2857" />
+      </value>
+    </option>
+    <option name="WARNING_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="F27A00" />
+        <option name="EFFECT_TYPE" value="2" />
+        <option name="ERROR_STRIPE_COLOR" value="F27A00" />
+      </value>
+    </option>
+    <option name="WEAK_WARNING_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="D6CFAF" />
+        <option name="EFFECT_TYPE" value="2" />
+        <option name="ERROR_STRIPE_COLOR" value="D6CFAF" />
+      </value>
+    </option>
+    <option name="GENERIC_SERVER_ERROR_OR_WARNING">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="F27A00" />
+        <option name="EFFECT_TYPE" value="2" />
+        <option name="ERROR_STRIPE_COLOR" value="F27A00" />
+      </value>
+    </option>
+    <option name="TYPO">
+      <value>
+        <option name="BACKGROUND" />
+        <option name="EFFECT_COLOR" value="D6CFAF" />
+        <option name="EFFECT_TYPE" value="2" />
       </value>
     </option>
     <option name="DEFAULT_TEXT">
